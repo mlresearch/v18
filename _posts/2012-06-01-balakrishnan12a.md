@@ -6,6 +6,7 @@ abstract: We describe our solution for the KDD Cup 2011 track 2 challenge. Our s
   task, and achieved a final leaderboard/Test 1 misclassification rate of 3.8863%.
   This paper provides details on both the modeling and ensemble creation steps.
 pdf: http://proceedings.mlr.press/v18/balakrishnan12a/balakrishnan12a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: balakrishnan12a
