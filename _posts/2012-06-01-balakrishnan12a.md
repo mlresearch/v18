@@ -18,6 +18,7 @@ lastpage: 213
 page: 199-213
 order: 199
 cycles: false
+bibtex_author: Balakrishnan, Suhrid and Wang, Rensheng and Scheidegger, Carlos and MacLellan, Angus and Hu, Yifan and Archer, Aaron and Krishnan, Shankar and Applegate, David and Ma, Guang Qin and Au, S. Tom
 author:
 - given: Suhrid
   family: Balakrishnan
